@@ -1,0 +1,183 @@
+<div
+  class="auth-modal"
+  id="authModal"
+  aria-hidden="true"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="authModalTitle"
+>
+  <div class="auth-box" tabindex="-1">
+    <div class="auth-top">
+      <div class="auth-tabs">
+        <button
+          class="tab-btn active"
+          id="loginTab"
+          type="button"
+          data-i18n="tabs.login"
+        >
+          Login
+        </button>
+        <button
+          class="tab-btn"
+          id="registerTab"
+          type="button"
+          data-i18n="tabs.register"
+        >
+          Register
+        </button>
+      </div>
+
+      <button
+        class="close-auth"
+        id="closeAuth"
+        type="button"
+        aria-label="Close authentication modal"
+      >
+        &times;
+      </button>
+    </div>
+
+    <div class="auth-content">
+      <!-- LOGIN FORM -->
+      <form class="auth-form active" id="loginForm">
+        <h2 id="authModalTitle" data-i18n="login.title">Welcome Back</h2>
+
+        <p class="auth-subtitle" data-i18n="login.subtitle">
+          Login to continue to your portfolio.
+        </p>
+
+        <div class="social-auth">
+          <button type="button" class="social-btn">
+            <ion-icon name="logo-google"></ion-icon>
+            <span data-i18n="login.google">Google</span>
+          </button>
+
+          <button type="button" class="social-btn">
+            <ion-icon name="logo-github"></ion-icon>
+            <span data-i18n="login.github">GitHub</span>
+          </button>
+        </div>
+
+        <div class="divider">
+          <span data-i18n="login.divider">or continue with email</span>
+        </div>
+
+        <div class="input-group">
+          <label data-i18n="login.email">Email Address</label>
+          <input
+            type="email"
+            data-i18n-placeholder="login.emailPlaceholder"
+            placeholder="Enter your Email"
+            required
+          />
+        </div>
+
+        <div class="input-group password-group">
+          <label data-i18n="login.password">Password</label>
+          <div class="password-wrap">
+            <input
+              type="password"
+              data-i18n-placeholder="login.passwordPlaceholder"
+              placeholder="Enter your Password"
+              required
+            />
+            <button
+              type="button"
+              class="toggle-password"
+              aria-label="Show password"
+            >
+              <ion-icon name="eye-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="auth-submit" data-i18n="login.submit">
+          Sign In
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- REGISTER FORM -->
+<form class="auth-form" id="registerForm">
+  <h2 data-i18n="register.title">Create Account</h2>
+
+  <p class="auth-subtitle" data-i18n="register.subtitle">
+    Join and start building with style.
+  </p>
+
+  <div class="social-auth">
+    <button type="button" class="social-btn">
+      <ion-icon name="logo-google"></ion-icon>
+      <span data-i18n="register.google">Google</span>
+    </button>
+    <button type="button" class="social-btn">
+      <ion-icon name="logo-github"></ion-icon>
+      <span data-i18n="register.github">GitHub</span>
+    </button>
+  </div>
+
+  <div class="divider">
+    <span data-i18n="register.divider">or register with email</span>
+  </div>
+
+  <div class="input-group">
+    <label data-i18n="register.name">Full Name</label>
+    <input
+      type="text"
+      data-i18n-placeholder="register.namePlaceholder"
+      placeholder="Enter your full name"
+      required
+    />
+  </div>
+
+  <div class="input-group">
+    <label data-i18n="register.email">Email Address</label>
+    <input
+      type="email"
+      data-i18n-placeholder="register.emailPlaceholder"
+      placeholder="Enter your email"
+      required
+    />
+  </div>
+
+  <div class="input-group password-group">
+    <label data-i18n="register.password">Password</label>
+    <div class="password-wrap">
+      <input
+        type="password"
+        data-i18n-placeholder="register.passwordPlaceholder"
+        placeholder="Create password"
+        required
+      />
+      <button type="button" class="toggle-password" aria-label="Show password">
+        <ion-icon name="eye-outline"></ion-icon>
+      </button>
+    </div>
+  </div>
+
+  <div class="input-group password-group">
+    <label data-i18n="register.confirmPassword">Confirm Password</label>
+    <div class="password-wrap">
+      <input
+        type="password"
+        data-i18n-placeholder="register.confirmPasswordPlaceholder"
+        placeholder="Repeat password"
+        required
+      />
+      <button type="button" class="toggle-password" aria-label="Show password">
+        <ion-icon name="eye-outline"></ion-icon>
+      </button>
+    </div>
+  </div>
+
+  <label class="terms-check">
+    <input type="checkbox" required />
+    <span data-i18n="register.terms"> I agree to the Terms & Conditions </span>
+  </label>
+
+  <button type="submit" class="auth-submit" data-i18n="register.submit">
+    Create Account
+  </button>
+</form>

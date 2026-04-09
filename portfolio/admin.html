@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/admin.css" />
+    <link rel="stylesheet" href="css/toast.css" />
+    <link rel="stylesheet" href="css/usable.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.web-fonts.ge/fonts/firago/css/firago.min.css"
+    />
+
+    <title>Admin Panel</title>
+  </head>
+  <body>
+    <header class="admin-topbar">
+      <div class="admin-topbar-left">
+        <a class="admin-back" href="index.html">
+          <ion-icon name="arrow-back-outline"></ion-icon>
+          <span data-i18n="admin.back">Back to Home</span>
+        </a>
+
+        <div class="admin-topbar-title">
+          <span data-i18n="admin.center" class="admin-badge"
+            >Control Center</span
+          >
+          <h1 data-i18n="admin.panel">Admin Panel</h1>
+        </div>
+      </div>
+
+      <div class="admin-topbar-actions">
+        <a class="admin-dashboard-link" href="dashboard.html">
+          <ion-icon name="speedometer-outline"></ion-icon>
+          <span data-i18n="admin.dashboard">Dashboard</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="admin-page">
+      <section class="admin-grid">
+        <article class="admin-card">
+          <h2 data-i18n="admin.current_user">Current User</h2>
+
+          <div class="admin-info-list">
+            <div class="admin-info-row">
+              <span data-i18n="admin.name">Name</span>
+              <strong id="adminUserName">-</strong>
+            </div>
+
+            <div class="admin-info-row">
+              <span data-i18n="admin.email">Email</span>
+              <strong id="adminUserEmail">-</strong>
+            </div>
+
+            <div class="admin-info-row">
+              <span data-i18n="admin.role">Role</span>
+              <strong data-i18n="admin.admin" id="adminUserRole">Admin</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="admin-card">
+          <h2 data-i18n="admin.user_stats">User Stats</h2>
+
+          <div class="admin-stats-grid">
+            <div class="admin-stat-box">
+              <span data-i18n="admin.logins">Logins</span>
+              <strong id="adminLogins">0</strong>
+            </div>
+
+            <div class="admin-stat-box">
+              <span data-i18n="admin.profile_updates">Profile Updates</span>
+              <strong id="adminProfileUpdates">0</strong>
+            </div>
+
+            <div class="admin-stat-box">
+              <span data-i18n="admin.projects_viewed">Projects Viewed</span>
+              <strong id="adminProjectsViewed">0</strong>
+            </div>
+
+            <div class="admin-stat-box">
+              <span data-i18n="admin.messages_sent">Messages Sent</span>
+              <strong id="adminMessagesSent">0</strong>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="admin-card admin-actions-card">
+        <h2 data-i18n="admin.quick_actions">Quick Actions</h2>
+
+        <div class="admin-actions">
+          <button
+            type="button"
+            id="resetStatsBtn"
+            data-i18n="admin.reset_stats"
+          >
+            Reset Stats
+          </button>
+          <button
+            type="button"
+            id="clearAvatarBtn"
+            data-i18n="admin.clear_avatar"
+          >
+            Remove Avatar
+          </button>
+          <button
+            type="button"
+            id="deleteAccountBtn"
+            class="danger"
+            data-i18n="admin.delete_account"
+          >
+            Delete Account
+          </button>
+        </div>
+      </section>
+
+      <section class="admin-card">
+        <h2 data-i18n="admin.project_controls">Project Controls</h2>
+        <p class="admin-section-text" data-i18n="admin.project_controls_text">
+          Use these actions to simulate project management in demo mode.
+        </p>
+
+        <div class="admin-actions">
+          <button
+            type="button"
+            id="increaseProjectsBtn"
+            data-i18n="admin.increase_projects"
+          >
+            +1 Project View
+          </button>
+          <button
+            type="button"
+            id="increaseMessagesBtn"
+            data-i18n="admin.increase_messages"
+          >
+            +1 Message Sent
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script type="module" src="js/admin.js"></script>
+    <script type="module" src="js/language.js"></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

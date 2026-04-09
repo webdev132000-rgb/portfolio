@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/auth-user.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/toast.css" />
+    <link rel="stylesheet" href="css/usable.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.web-fonts.ge/fonts/firago/css/firago.min.css"
+    />
+
+    <title>User Dashboard</title>
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <a class="dashboard-back" href="index.html">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+        <span data-i18n="dashboard.back">Back to Home</span>
+      </a>
+    </header>
+
+    <main class="dashboard-page">
+      <section class="dashboard-hero">
+        <div class="dashboard-profile-card">
+          <div class="dashboard-avatar" id="dashboardAvatar">U</div>
+
+          <div class="dashboard-profile-info">
+            <span class="dashboard-badge" data-i18n="dashboard.profile">
+              Profile Overview
+            </span>
+            <h1 id="dashboardName">User Name</h1>
+            <p id="dashboardEmail">user@example.com</p>
+            <p class="dashboard-subtitle" data-i18n="dashboard.subtitle">
+              Welcome back to your personal workspace.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard-section">
+        <div class="dashboard-section-head">
+          <h2 data-i18n="dashboard.stats">Your Stats</h2>
+        </div>
+
+        <div class="dashboard-stats-grid">
+          <article class="dashboard-stat-card">
+            <span class="dashboard-stat-number" id="dashboardProjectsViewed"
+              >0</span
+            >
+            <span class="dashboard-stat-label" data-i18n="dashboard.projects">
+              Projects Viewed
+            </span>
+          </article>
+
+          <article class="dashboard-stat-card">
+            <span class="dashboard-stat-number" id="dashboardLogins">0</span>
+            <span class="dashboard-stat-label" data-i18n="dashboard.logins">
+              Logins
+            </span>
+          </article>
+
+          <article class="dashboard-stat-card">
+            <span class="dashboard-stat-number" id="dashboardProfileUpdates"
+              >0</span
+            >
+            <span class="dashboard-stat-label" data-i18n="dashboard.updates">
+              Profile Updates
+            </span>
+          </article>
+
+          <article class="dashboard-stat-card">
+            <span class="dashboard-stat-number" id="dashboardMessagesSent"
+              >3</span
+            >
+            <span class="dashboard-stat-label" data-i18n="dashboard.messages">
+              Messages Sent
+            </span>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-section">
+        <div class="dashboard-section-head">
+          <h2 data-i18n="dashboard.activity">Recent Activity</h2>
+        </div>
+
+        <div class="dashboard-activity-list">
+          <article class="dashboard-activity-item">
+            <div class="dashboard-activity-dot"></div>
+            <div>
+              <h3 data-i18n="dashboard.activity1">
+                Updated profile information
+              </h3>
+              <p data-i18n="dashboard.today">Today</p>
+            </div>
+          </article>
+
+          <article class="dashboard-activity-item">
+            <div class="dashboard-activity-dot"></div>
+            <div>
+              <h3 data-i18n="dashboard.activity2">Changed avatar image</h3>
+              <p data-i18n="dashboard.yesterday">Yesterday</p>
+            </div>
+          </article>
+
+          <article class="dashboard-activity-item">
+            <div class="dashboard-activity-dot"></div>
+            <div>
+              <h3 data-i18n="dashboard.activity3">Logged into account</h3>
+              <p data-i18n="dashboard.twoDaysAgo">2 days ago</p>
+            </div>
+          </article>
+
+          <article class="dashboard-activity-item">
+            <div class="dashboard-activity-dot"></div>
+            <div>
+              <h3 data-i18n="dashboard.activity4">Viewed portfolio projects</h3>
+              <p data-i18n="dashboard.threeDaysAgo">3 days ago</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="js/dashboard.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

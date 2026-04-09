@@ -1,0 +1,32 @@
+/* ---- CTA SECTION ---- */
+
+.cta {
+  padding: 120px 10%;
+  background: linear-gradient(135deg, #1b1645, #0f1635);
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  color: #9ca3af;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6c63ff, #8b5cf6);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+}

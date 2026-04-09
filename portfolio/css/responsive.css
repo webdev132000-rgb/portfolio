@@ -1,0 +1,566 @@
+/* =========================
+   1400px
+========================= */
+@media (max-width: 1400px) {
+  .main-header,
+  header {
+    padding: 20px 50px;
+  }
+
+  .hero h1 {
+    font-size: 56px;
+  }
+
+  .services,
+  .projects,
+  .stats,
+  .contact,
+  .cta,
+  .footer,
+  .testimonials {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+}
+
+/* =========================
+   1200px
+========================= */
+@media (max-width: 1200px) {
+  .main-header,
+  header {
+    padding: 18px 32px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+  }
+
+  .services-grid,
+  .projects-grid,
+  .stats-grid,
+  .testimonials-grid,
+  .footer-grid {
+    gap: 24px;
+  }
+
+  .service-card,
+  .testimonials-card,
+  .stat-card {
+    padding: 32px 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================
+   1100px
+========================= */
+@media (max-width: 1100px) {
+  .main-header,
+  header {
+    padding: 16px 24px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .main-nav,
+  .nav-buttons {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+  }
+
+  .main-nav.show,
+  .nav-buttons.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .main-nav {
+    top: calc(100% + 12px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(6, 10, 30, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+  }
+
+  .main-nav a {
+    margin: 0;
+    padding: 14px 12px;
+    border-radius: 12px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+  }
+
+  .main-nav a:hover {
+    background: rgba(124, 124, 255, 0.08);
+  }
+
+  .nav-buttons {
+    top: calc(100% + 320px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(6, 10, 30, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .nav-buttons .login,
+  .nav-buttons .start {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-left: 0;
+    min-height: 48px;
+  }
+
+  .nav-buttons .start a {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .language {
+    width: 100%;
+  }
+
+  .lang-toggle {
+    width: 100%;
+    margin-left: 0;
+    justify-content: center;
+    min-height: 48px;
+  }
+
+  .lang-menu {
+    position: static;
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+/* =========================
+   992px
+========================= */
+@media (max-width: 992px) {
+  .hero {
+    margin-top: 120px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero p {
+    max-width: 560px;
+  }
+
+  .services,
+  .projects,
+  .stats,
+  .contact,
+  .cta {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .skills {
+    padding: 70px 6%;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills h2 {
+    font-size: 34px;
+  }
+
+  .testimonials {
+    margin-top: 120px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .services-grid,
+  .projects-grid,
+  .testimonials-grid,
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-card {
+    padding: 18px;
+  }
+
+  .project-image {
+    height: 200px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 24px;
+  }
+
+  .footer-col:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-col:first-child p {
+    max-width: 420px;
+  }
+}
+
+/* =========================
+   768px
+========================= */
+@media (max-width: 768px) {
+  body.menu-open {
+    overflow: hidden;
+  }
+
+  .main-header,
+  header {
+    padding: 14px 16px;
+  }
+
+  .menu-toggle {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+  }
+
+  .main-nav,
+  .nav-buttons {
+    left: 16px;
+    right: 16px;
+  }
+
+  .main-nav {
+    top: calc(100% + 10px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px;
+    border-radius: 20px;
+    background: rgba(6, 10, 30, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+  }
+
+  .main-nav a {
+    margin: 0;
+    padding: 14px 12px;
+    border-radius: 12px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+  }
+
+  .main-nav a:hover {
+    background: rgba(124, 124, 255, 0.08);
+  }
+
+  .nav-buttons {
+    top: calc(100% + 250px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 20px;
+    background: rgba(6, 10, 30, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .nav-buttons .login,
+  .nav-buttons .start {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-left: 0;
+    min-height: 48px;
+  }
+
+  .nav-buttons .start a {
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+  }
+
+  .language,
+  .lang-toggle {
+    width: 100%;
+  }
+
+  .lang-toggle {
+    justify-content: center;
+    min-height: 48px;
+  }
+
+  .lang-menu {
+    position: static;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .hero {
+    margin-top: 110px;
+    padding: 0 16px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .hero p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 28px;
+    width: 100%;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+    max-width: 100%;
+    min-height: 48px;
+    margin: 0;
+  }
+
+  .services,
+  .projects,
+  .skills,
+  .testimonials,
+  .stats,
+  .contact,
+  .cta,
+  .footer {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  .services h2,
+  .projects h2,
+  .skills h2,
+  .contact h2,
+  .cta h2,
+  .testimonials h2 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .services-grid,
+  .projects-grid,
+  .testimonials-grid,
+  .stats-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card,
+  .project-card,
+  .testimonials-card,
+  .stat-card {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 18px;
+  }
+
+  .project-card {
+    overflow: hidden;
+  }
+
+  .project-image {
+    height: 220px;
+  }
+
+  .project-image img {
+    display: block;
+    width: 100%;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-top: 14px;
+  }
+
+  .tags span {
+    margin: 0;
+  }
+
+  .project-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .project-buttons {
+    margin-left: 0;
+  }
+
+  .project-buttons a,
+  .socials1 a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .skills {
+    padding: 70px 20px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills h2 {
+    font-size: 32px;
+  }
+
+  .skills-text {
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+
+  .skill-card {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+
+  .skill-card h3 {
+    font-size: 20px;
+  }
+
+  .testimonials {
+    margin-top: 90px;
+  }
+
+  .testimonials-card {
+    padding: 24px 18px;
+    border-radius: 18px;
+  }
+
+  .testimonials-card h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .testimonials-card p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form button {
+    width: 100%;
+  }
+
+  .socials1 {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .cta p,
+  .projects-text,
+  .services-text,
+  .testimonials-text {
+    max-width: 100%;
+  }
+
+  .footer {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .footer-col {
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .footer-col:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .footer-bottom {
+    margin-top: 32px;
+    padding-top: 18px;
+  }
+
+  .auth-box {
+    width: 100%;
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .auth-top {
+    align-items: flex-start;
+  }
+
+  .social-auth {
+    grid-template-columns: 1fr;
+  }
+
+  #scrollTopBtn {
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+  }
+
+  .projects-controls {
+    gap: 16px;
+  }
+}

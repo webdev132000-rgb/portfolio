@@ -1,0 +1,79 @@
+/* ---- ANIMATIONS ---- */
+
+.js_wp_1,
+.js_wp_2 {
+  opacity: 1;
+}
+
+.js_wp_1.animate__animated,
+.js_wp_2.animate__animated {
+  opacity: 1;
+}
+
+/* SCROLL TO UP */
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 40px;
+  right: 600px;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 16px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+#scrollTopBtn.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#scrollTopBtn span {
+  width: 14px;
+  height: 14px;
+
+  border-left: 2px solid white;
+  border-top: 2px solid white;
+
+  transform: rotate(45deg);
+}
+
+/* Hover effect */
+#scrollTopBtn:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+#scrollTopBtn span {
+  animation: arrowUp 1.2s infinite;
+}
+
+#scrollTopBtn span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+#scrollTopBtn span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes arrowUp {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translateY(6px);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) translateY(-6px);
+  }
+}

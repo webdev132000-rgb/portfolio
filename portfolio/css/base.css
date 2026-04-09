@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(80, 80, 200, 0.25),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #020617, #050b1f, #0a1235);
+  color: white;
+}

@@ -1,0 +1,161 @@
+/* ---- STICKY MENU ---- */
+
+.main-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+
+  background: rgba(5, 8, 22, 0.35);
+  transition: all 0.35s ease;
+}
+
+.main-header.sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  background: rgba(5, 8, 22, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ---- HEADER ---- */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: rgba(5, 8, 22, 0.6);
+  backdrop-filter: blur(8px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #7979fc;
+  cursor: pointer;
+}
+
+.logo:hover {
+  color: #5a5aff;
+  transition: color 0.5s ease;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #cfcfcf;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #7979fc;
+  transition: color 0.5s ease;
+}
+
+/* ---- HAMBURGER MENU ---- */
+
+.main-nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-toggle {
+  display: none;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: white;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.login {
+  margin-left: 10px;
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.login:hover {
+  color: #7979fc;
+  transition:
+    background 0.5s ease,
+    color 0.5s ease;
+}
+
+.user {
+  margin: -2px 4px;
+}
+
+.start {
+  margin-left: 10px;
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #7979fc;
+  color: white;
+}
+
+.start a {
+  color: white;
+  text-decoration: none;
+}
+
+.start:hover {
+  background: #5a5aff;
+  color: white;
+  transition:
+    background 0.5s ease,
+    color 0.5s ease;
+}

@@ -1,0 +1,1294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/auth-user.css" />
+    <link rel="stylesheet" href="css/profile.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/toast.css " />
+    <link rel="stylesheet" href="css/auth.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/services.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/testimonials.css" />
+    <link rel="stylesheet" href="css/stats.css" />
+    <link rel="stylesheet" href="css/cta.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/scroll-and-animations.css" />
+    <link rel="stylesheet" href="css/usable.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/assistant.css" />
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/cropperjs@1.6.2/dist/cropper.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.web-fonts.ge/fonts/firago/css/firago.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader-content">
+        <div class="loader-ring"></div>
+        <p>Loading...</p>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <div class="logo">WEBDEV.COM</div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects"
+          >Projects</a
+        >
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#testimonials" class="nav-link" data-i18n="nav.testimonials"
+          >Testimonials</a
+        >
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-buttons" id="navButtons">
+        <div class="auth-user" id="authUser" hidden>
+          <button class="auth-user-trigger" id="authUserTrigger" type="button">
+            <div class="auth-user-avatar" id="authUserAvatar">U</div>
+            <span class="auth-user-name" id="authUserName"></span>
+            <ion-icon name="chevron-down-outline"></ion-icon>
+          </button>
+
+          <div class="auth-user-dropdown" id="authUserDropdown">
+            <div class="auth-user-card">
+              <div class="auth-user-card-top">
+                <div class="auth-user-avatar large" id="authUserAvatarCard">
+                  U
+                </div>
+
+                <div class="auth-user-meta">
+                  <h4 id="authUserFullName" data-i18n="auth.userName">
+                    User Name
+                  </h4>
+                  <p id="authUserEmail">user@example.com</p>
+                </div>
+              </div>
+
+              <div class="auth-user-card-actions">
+                <button
+                  class="auth-dropdown-item"
+                  type="button"
+                  id="adminPanelBtn"
+                  hidden
+                >
+                  <ion-icon name="settings-outline"></ion-icon>
+                  <span data-i18n="admin.panel">Admin Panel</span>
+                </button>
+
+                <button
+                  class="auth-dropdown-item"
+                  type="button"
+                  id="dashboardBtn"
+                >
+                  <ion-icon name="speedometer-outline"></ion-icon>
+                  <span data-i18n="auth.dashboard">Dashboard</span>
+                </button>
+
+                <button
+                  class="auth-dropdown-item"
+                  type="button"
+                  id="profileBtn"
+                >
+                  <ion-icon name="create-outline"></ion-icon>
+                  <span data-i18n="auth.editProfile">Edit Profile</span>
+                </button>
+
+                <button
+                  class="auth-dropdown-item logout-item"
+                  id="logoutBtn"
+                  type="button"
+                >
+                  <ion-icon name="log-out-outline"></ion-icon>
+                  <span data-i18n="auth.logout">Logout</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="login" id="openAuth" type="button">
+          <ion-icon class="user" name="log-in-outline"></ion-icon>
+          <span data-i18n="nav.login">Login</span>
+        </button>
+
+        <button class="start" type="button">
+          <a href="#contact" data-i18n="nav.start">Get Started</a>
+        </button>
+
+        <div class="language">
+          <button class="lang-toggle" id="langToggle" type="button">
+            <ion-icon name="language-outline"></ion-icon>
+            <span id="currentLang">EN</span>
+          </button>
+
+          <div class="lang-menu" id="langMenu">
+            <button type="button" data-lang="en">🇬🇧 English</button>
+            <button type="button" data-lang="ka">🇬🇪 ქართული</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Auth Modal -->
+    <div
+      class="auth-modal"
+      id="authModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="authModalTitle"
+    >
+      <div class="auth-box" tabindex="-1">
+        <div class="auth-top">
+          <div class="auth-tabs">
+            <button
+              class="tab-btn active"
+              id="loginTab"
+              type="button"
+              data-i18n="tabs.login"
+            >
+              Login
+            </button>
+            <button
+              class="tab-btn"
+              id="registerTab"
+              type="button"
+              data-i18n="tabs.register"
+            >
+              Register
+            </button>
+          </div>
+
+          <button
+            class="close-auth"
+            id="closeAuth"
+            type="button"
+            aria-label="Close authentication modal"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="auth-content">
+          <!-- LOGIN FORM -->
+          <form class="auth-form active" id="loginForm">
+            <h2 id="authModalTitle" data-i18n="login.title">Welcome Back</h2>
+
+            <p class="auth-subtitle" data-i18n="login.subtitle">
+              Login to continue to your portfolio.
+            </p>
+
+            <div class="social-auth">
+              <button type="button" class="social-btn">
+                <ion-icon name="logo-google"></ion-icon>
+                <span data-i18n="login.google">Google</span>
+              </button>
+
+              <button type="button" class="social-btn">
+                <ion-icon name="logo-github"></ion-icon>
+                <span data-i18n="login.github">GitHub</span>
+              </button>
+            </div>
+
+            <div class="divider">
+              <span data-i18n="login.divider">or continue with email</span>
+            </div>
+
+            <div class="input-group">
+              <label data-i18n="login.email">Email Address</label>
+              <input
+                type="email"
+                name="email"
+                data-i18n-placeholder="login.emailPlaceholder"
+                placeholder="Enter your Email"
+                required
+              />
+            </div>
+
+            <div class="input-group password-group">
+              <label data-i18n="login.password">Password</label>
+              <div class="password-wrap">
+                <input
+                  type="password"
+                  name="password"
+                  data-i18n-placeholder="login.passwordPlaceholder"
+                  placeholder="Enter your Password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  aria-label="Show password"
+                >
+                  <ion-icon name="eye-outline"></ion-icon>
+                </button>
+              </div>
+            </div>
+
+            <div class="auth-inline-actions">
+              <label class="terms-check remember-check">
+                <input type="checkbox" name="rememberMe" />
+                <span>Remember me</span>
+              </label>
+
+              <button
+                type="button"
+                class="auth-link-btn"
+                id="forgotPasswordBtn"
+              >
+                Forgot password?
+              </button>
+            </div>
+
+            <button type="submit" class="auth-submit" data-i18n="login.submit">
+              Sign In
+            </button>
+          </form>
+
+          <!-- REGISTER FORM -->
+          <form class="auth-form" id="registerForm">
+            <h2 data-i18n="register.title">Create Account</h2>
+
+            <p class="auth-subtitle" data-i18n="register.subtitle">
+              Join and start building with style.
+            </p>
+
+            <div class="social-auth">
+              <button type="button" class="social-btn">
+                <ion-icon name="logo-google"></ion-icon>
+                <span data-i18n="register.google">Google</span>
+              </button>
+              <button type="button" class="social-btn">
+                <ion-icon name="logo-github"></ion-icon>
+                <span data-i18n="register.github">GitHub</span>
+              </button>
+            </div>
+
+            <div class="divider">
+              <span data-i18n="register.divider">or register with email</span>
+            </div>
+
+            <div class="input-group">
+              <label data-i18n="register.name">Full Name</label>
+              <input
+                type="text"
+                name="fullName"
+                data-i18n-placeholder="register.namePlaceholder"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label data-i18n="register.email">Email Address</label>
+              <input
+                type="email"
+                name="email"
+                data-i18n-placeholder="register.emailPlaceholder"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="input-group password-group">
+              <label data-i18n="register.password">Password</label>
+              <div class="password-wrap">
+                <input
+                  type="password"
+                  name="password"
+                  data-i18n-placeholder="register.passwordPlaceholder"
+                  placeholder="Create password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  aria-label="Show password"
+                >
+                  <ion-icon name="eye-outline"></ion-icon>
+                </button>
+              </div>
+            </div>
+
+            <div class="input-group password-group">
+              <label data-i18n="register.confirmPassword"
+                >Confirm Password</label
+              >
+              <div class="password-wrap">
+                <input
+                  type="password"
+                  name="confirmPassword"
+                  data-i18n-placeholder="register.confirmPasswordPlaceholder"
+                  placeholder="Repeat password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  aria-label="Show password"
+                >
+                  <ion-icon name="eye-outline"></ion-icon>
+                </button>
+              </div>
+            </div>
+
+            <label class="terms-check">
+              <input type="checkbox" name="terms" required />
+              <span data-i18n="register.terms">
+                I agree to the Terms & Conditions
+              </span>
+            </label>
+
+            <button
+              type="submit"
+              class="auth-submit"
+              data-i18n="register.submit"
+            >
+              Create Account
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <section class="hero js_wp_1" id="home">
+      <span class="badge" data-i18n="hero.badge">Frontend Developer</span>
+
+      <h1>
+        <span data-i18n="hero.title1">Build modern websites</span><br />
+        <span data-i18n="hero.title2">with</span>
+        <span data-i18n="hero.highlight">clean code</span>
+      </h1>
+
+      <p data-i18n="hero.text">
+        I create modern, fast and responsive websites using clean code and
+        modern technologies.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary" data-i18n="hero.projectsBtn">
+          View Projects
+        </button>
+        <button class="secondary" data-i18n="hero.contactBtn">
+          Contact Me
+        </button>
+      </div>
+    </section>
+
+    <section class="services" id="about">
+      <h2 class="js_wp_2" data-i18n="about.title">Our Services</h2>
+
+      <p class="services-text js_wp_2" data-i18n="about.text">
+        We provide powerful digital solutions that help businesses grow faster
+        and build better online experiences.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card js_wp_2">
+          <h3 data-i18n="services.webDevelopment">Web Development</h3>
+          <p data-i18n="services.webDevelopmentText">
+            Modern, scalable and high performance websites built with the latest
+            technologies.
+          </p>
+        </div>
+
+        <div class="service-card js_wp_2">
+          <h3 data-i18n="services.uiUxDesign">UI / UX Design</h3>
+          <p data-i18n="services.uiUxDesignText">
+            Clean and user-focused interfaces designed to create better
+            experiences.
+          </p>
+        </div>
+
+        <div class="service-card js_wp_2">
+          <h3 data-i18n="services.productStrategy">Product Strategy</h3>
+          <p data-i18n="services.productStrategyText">
+            Helping startups turn ideas into powerful digital products.
+          </p>
+        </div>
+
+        <div class="service-card js_wp_2">
+          <h3 data-i18n="services.seoOptimization">SEO Optimization</h3>
+          <p data-i18n="services.seoOptimizationText">
+            Improve visibility and grow your business with smart SEO strategies.
+          </p>
+        </div>
+      </div>
+
+      <div class="services-workflow js_wp_2">
+        <div class="services-block-head">
+          <span class="services-mini-badge" data-i18n="workflow.badge"
+            >How I Work</span
+          >
+          <h3 data-i18n="workflow.title">
+            Simple process, clear communication, strong result
+          </h3>
+          <p data-i18n="workflow.text">
+            Every project goes through a structured workflow so you always know
+            what happens next.
+          </p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-card">
+            <div class="workflow-icon">
+              <ion-icon name="chatbubbles-outline"></ion-icon>
+            </div>
+            <span class="workflow-step">01</span>
+            <h4 data-i18n="workflow.step1Title">Discovery & Strategy</h4>
+            <p data-i18n="workflow.step1Text">
+              We discuss your goals, audience, style, and business needs to
+              build the right direction.
+            </p>
+          </article>
+
+          <article class="workflow-card">
+            <div class="workflow-icon">
+              <ion-icon name="color-wand-outline"></ion-icon>
+            </div>
+            <span class="workflow-step">02</span>
+            <h4 data-i18n="workflow.step2Title">Design & Structure</h4>
+            <p data-i18n="workflow.step2Text">
+              I create a modern layout, content structure, and user-focused
+              interface tailored to your brand.
+            </p>
+          </article>
+
+          <article class="workflow-card">
+            <div class="workflow-icon">
+              <ion-icon name="code-slash-outline"></ion-icon>
+            </div>
+            <span class="workflow-step">03</span>
+            <h4 data-i18n="workflow.step3Title">Development & Launch</h4>
+            <p data-i18n="workflow.step3Text">
+              Your website is developed, optimized, tested across devices, and
+              prepared for launch.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <div class="pricing-section js_wp_2">
+        <div class="services-block-head">
+          <span class="services-mini-badge" data-i18n="pricing.badge"
+            >Pricing Plans</span
+          >
+          <h3 data-i18n="pricing.title">
+            Choose the package that fits your project
+          </h3>
+          <p data-i18n="pricing.text">
+            Flexible pricing for startups, personal brands, and growing
+            businesses.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="pricing-top">
+              <span class="pricing-plan" data-i18n="pricing.basic">Basic</span>
+              <div class="pricing-icon">
+                <ion-icon name="flash-outline"></ion-icon>
+              </div>
+            </div>
+
+            <h4 data-i18n="pricing.basicTitle">Landing Page</h4>
+            <div class="pricing-price">
+              <span class="pricing-currency">$</span>
+              <strong>150</strong>
+            </div>
+            <p class="pricing-timeline" data-i18n="pricing.basicTimeline">
+              Timeline: 3–5 days
+            </p>
+
+            <ul class="pricing-features">
+              <li data-i18n="pricing.basicFeature1">
+                Responsive single-page website
+              </li>
+              <li data-i18n="pricing.basicFeature2">Modern UI design</li>
+              <li data-i18n="pricing.basicFeature3">
+                Contact section integration
+              </li>
+              <li data-i18n="pricing.basicFeature4">Basic SEO structure</li>
+            </ul>
+
+            <a
+              href="#contact"
+              class="pricing-btn"
+              data-i18n="pricing.getStarted"
+              >Get Started</a
+            >
+          </article>
+
+          <article class="pricing-card pricing-card-featured">
+            <div class="pricing-popular" data-i18n="pricing.popular">
+              Most Popular
+            </div>
+
+            <div class="pricing-top">
+              <span class="pricing-plan" data-i18n="pricing.standard"
+                >Standard</span
+              >
+              <div class="pricing-icon">
+                <ion-icon name="layers-outline"></ion-icon>
+              </div>
+            </div>
+
+            <h4 data-i18n="pricing.standardTitle">Business Website</h4>
+            <div class="pricing-price">
+              <span class="pricing-currency">$</span>
+              <strong>350</strong>
+            </div>
+            <p class="pricing-timeline" data-i18n="pricing.standardTimeline">
+              Timeline: 5–10 days
+            </p>
+
+            <ul class="pricing-features">
+              <li data-i18n="pricing.standardFeature1">Up to 5 custom pages</li>
+              <li data-i18n="pricing.standardFeature2">
+                Responsive design for all devices
+              </li>
+              <li data-i18n="pricing.standardFeature3">
+                Project sections and service blocks
+              </li>
+              <li data-i18n="pricing.standardFeature4">
+                Improved SEO and performance
+              </li>
+            </ul>
+
+            <a
+              href="#contact"
+              class="pricing-btn"
+              data-i18n="pricing.getStarted"
+              >Get Started</a
+            >
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-top">
+              <span class="pricing-plan" data-i18n="pricing.premium"
+                >Premium</span
+              >
+              <div class="pricing-icon">
+                <ion-icon name="rocket-outline"></ion-icon>
+              </div>
+            </div>
+
+            <h4 data-i18n="pricing.premiumTitle">Advanced Custom Project</h4>
+            <div class="pricing-price">
+              <span class="pricing-currency">$</span>
+              <strong>700</strong>
+            </div>
+            <p class="pricing-timeline" data-i18n="pricing.premiumTimeline">
+              Timeline: 10–21 days
+            </p>
+
+            <ul class="pricing-features">
+              <li data-i18n="pricing.premiumFeature1">Custom UI/UX solution</li>
+              <li data-i18n="pricing.premiumFeature2">
+                Dashboard or advanced sections
+              </li>
+              <li data-i18n="pricing.premiumFeature3">
+                Animations and interaction details
+              </li>
+              <li data-i18n="pricing.premiumFeature4">
+                Priority support and revisions
+              </li>
+            </ul>
+
+            <a
+              href="#contact"
+              class="pricing-btn"
+              data-i18n="pricing.getStarted"
+              >Get Started</a
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 class="js_wp_1" data-i18n="projects.title">Our Projects</h2>
+
+      <p class="projects-text js_wp_1" data-i18n="projects.text">
+        Explore some of the digital products and websites we have built for
+        innovative companies.
+      </p>
+
+      <div class="projects-controls js_wp_1">
+        <div class="projects-search">
+          <input
+            type="text"
+            id="projectsSearch"
+            data-i18n-placeholder="projects.searchPlaceholder"
+            placeholder="Search projects..."
+            aria-label="Search projects"
+          />
+        </div>
+
+        <div class="projects-filters" id="projectsFilters">
+          <button class="filter-btn active" type="button" data-filter="all">
+            All
+          </button>
+          <button class="filter-btn" type="button" data-filter="dashboard">
+            Dashboard
+          </button>
+          <button class="filter-btn" type="button" data-filter="ecommerce">
+            Ecommerce
+          </button>
+          <button class="filter-btn" type="button" data-filter="finance">
+            Finance
+          </button>
+          <button class="filter-btn" type="button" data-filter="landing-page">
+            Landing Page
+          </button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+
+      <p class="projects-empty" id="projectsEmpty" hidden>No projects found.</p>
+    </section>
+
+    <section class="skills section" id="skills">
+      <h2 class="js_wp_2" data-i18n="skills.title">Technologies I Work With</h2>
+      <p class="skills-text js_wp_2" data-i18n="skills.text">
+        I build modern, responsive, and user-friendly websites using clean code
+        and the latest frontend tools.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-card js_wp_2">
+          <div class="skill-icon">
+            <ion-icon name="logo-html5"></ion-icon>
+          </div>
+          <h3>HTML5</h3>
+          <p data-i18n="skills.html">
+            Semantic and accessible page structure for modern websites.
+          </p>
+        </div>
+
+        <div class="skill-card js_wp_2">
+          <div class="skill-icon">
+            <ion-icon name="logo-css3"></ion-icon>
+          </div>
+          <h3>CSS3</h3>
+          <p data-i18n="skills.css">
+            Responsive layouts, animations, Flexbox, Grid, and modern UI
+            styling.
+          </p>
+        </div>
+
+        <div class="skill-card js_wp_2">
+          <div class="skill-icon">
+            <ion-icon name="logo-javascript"></ion-icon>
+          </div>
+          <h3>JavaScript</h3>
+          <p data-i18n="skills.javascript">
+            Interactive features, DOM manipulation, validation, and UI logic.
+          </p>
+        </div>
+
+        <div class="skill-card js_wp_2">
+          <div class="skill-icon">
+            <ion-icon name="logo-react"></ion-icon>
+          </div>
+          <h3>React</h3>
+          <p data-i18n="skills.react">
+            Reusable components and dynamic interfaces for scalable projects.
+          </p>
+        </div>
+
+        <div class="skill-card js_wp_2">
+          <div class="skill-icon">
+            <ion-icon name="git-branch-outline"></ion-icon>
+          </div>
+          <h3>Git & GitHub</h3>
+          <p data-i18n="skills.git">
+            Version control, collaboration, and clean project workflow.
+          </p>
+        </div>
+
+        <div class="skill-card js_wp_2">
+          <div class="skill-icon">
+            <ion-icon name="phone-portrait-outline"></ion-icon>
+          </div>
+          <h3>Responsive Design</h3>
+          <p data-i18n="skills.responsive">
+            Layouts optimized for desktop, tablet, and mobile devices.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <h2 class="js_wp_2" data-i18n="testimonials.title">
+        What Our Clients Say
+      </h2>
+
+      <p class="testimonials-text js_wp_2" data-i18n="testimonials.text">
+        Feedback and experiences from our clients that speak to the quality of
+        our work.
+      </p>
+
+      <div class="testimonials-grid">
+        <div class="testimonials-card js_wp_2">
+          <img src="img/avatar3.jpg" alt="avatar3" />
+          <h3 data-i18n="testimonials.john">John Doe</h3>
+          <p data-i18n="testimonials.johnText">
+            "From the very first interaction, it was clear we were working with
+            a professional team. Everything was handled quickly, smoothly, and
+            with great attention to detail. It's rare to experience service like
+            this."
+          </p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="testimonials-card js_wp_2">
+          <img src="img/avatar2.jpg" alt="avatar2" />
+          <h3 data-i18n="testimonials.jane">Jane Smith</h3>
+          <p data-i18n="testimonials.janeText">
+            "The final result exceeded all of our expectations. The level of
+            quality and attention to detail is impressive. You can really tell
+            that this team takes pride in their work."
+          </p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="testimonials-card js_wp_2">
+          <img src="img/avatar1.jpg" alt="avatar1" />
+          <h3 data-i18n="testimonials.alice">Alice Johnson</h3>
+          <p data-i18n="testimonials.aliceText">
+            "The entire process was smooth and transparent. Communication was
+            clear at every stage, and we always knew what was happening. A very
+            professional and friendly team to work with."
+          </p>
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="testimonials-card js_wp_2">
+          <img src="img/avatar4.jpg" alt="avatar4" />
+          <h3 data-i18n="testimonials.bob">Bob Williams</h3>
+          <p data-i18n="testimonials.bobText">
+            "This is a team you can truly rely on. They delivered exactly what
+            they promised — high quality, professionalism, and great results. I
+            would definitely recommend them to anyone."
+          </p>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stats-grid js_wp_1">
+        <div class="stat-card active">
+          <h2>150+</h2>
+          <p data-i18n="stats.projectsCompleted">Projects Completed</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>90+</h2>
+          <p data-i18n="stats.happyClients">Happy Clients</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>7+</h2>
+          <p data-i18n="stats.yearsExperience">Years Experience</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>25+</h2>
+          <p data-i18n="stats.teamMembers">Team Members</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="js_wp_2" data-i18n="contact.me">Contact Me</h2>
+
+      <p class="js_wp_2" data-i18n="contact.text">
+        I'll be happy to answer your questions and discuss your project.
+      </p>
+
+      <form class="contact-form js_wp_2">
+        <input
+          data-i18n="contact.name"
+          type="text"
+          data-i18n-placeholder="contact.namePlaceholder"
+          placeholder="Your Name"
+          required
+        />
+        <input
+          data-i18n="contact.email"
+          type="email"
+          data-i18n-placeholder="contact.emailPlaceholder"
+          placeholder="Email Address"
+          required
+        />
+        <textarea
+          data-i18n="contact.message"
+          data-i18n-placeholder="contact.messagePlaceholder"
+          placeholder="Your Message"
+        ></textarea>
+
+        <button type="submit" data-i18n="contact.submit">Send Message</button>
+      </form>
+
+      <div class="socials1 js_wp_2">
+        <a href="#" aria-label="Visit GitHub profile">
+          <ion-icon name="logo-github"></ion-icon>
+        </a>
+        <a href="#" aria-label="Visit LinkedIn profile">
+          <ion-icon name="logo-linkedin"></ion-icon>
+        </a>
+        <a href="mailto:you@example.com" aria-label="Send email">
+          <ion-icon name="mail-outline"></ion-icon>
+        </a>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2 class="js_wp_1" data-i18n="start.title">
+        Ready to build your next digital product?
+      </h2>
+
+      <p class="js_wp_1" data-i18n="start.text">
+        Let's work together to create something amazing for your business.
+      </p>
+
+      <button class="cta-button js_wp_1" data-i18n="start.button">
+        Start Your Project
+      </button>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="logo">WEBDEV.COM</h3>
+          <p data-i18n="footer.aboutText">
+            I build modern digital <br />
+            products for startups <br />
+            and companies around <br />
+            the world.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.company">Company</h4>
+
+          <a href="#" data-i18n="footer.about">About</a>
+          <a href="#" data-i18n="footer.services">Services</a>
+          <a href="#" data-i18n="footer.projects">Projects</a>
+          <a href="#" data-i18n="footer.contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.resources">Resources</h4>
+          <a href="#" data-i18n="footer.blog">Blog</a>
+          <a href="#" data-i18n="footer.helpCenter">Help Center</a>
+          <a href="#" data-i18n="footer.privacyPolicy">Privacy Policy</a>
+          <a href="#" data-i18n="footer.terms">Terms</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.FollowMe">Follow Me</h4>
+          <a href="#"
+            ><ion-icon class="twitter" name="logo-twitter"></ion-icon>Twitter</a
+          >
+          <a href="#"
+            ><ion-icon class="linked" name="logo-linkedin"></ion-icon
+            >LinkedIn</a
+          >
+          <a href="#"
+            ><ion-icon class="insta" name="logo-instagram"></ion-icon
+            >Instagram</a
+          >
+          <a href="#"
+            ><ion-icon class="github" name="logo-github"></ion-icon>Github</a
+          >
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">
+          &copy; 2026 WEBDEV. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Profile Modal -->
+    <div
+      class="profile-modal"
+      id="profileModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="profileModalTitle"
+    >
+      <div class="profile-box" tabindex="-1">
+        <div class="profile-box-glow"></div>
+
+        <div class="profile-top">
+          <div class="profile-heading">
+            <div class="profile-avatar-wrap">
+              <div class="profile-avatar-large" id="profileAvatarLarge">U</div>
+
+              <label class="profile-avatar-edit" for="profileAvatarInput">
+                <ion-icon name="camera-outline"></ion-icon>
+              </label>
+
+              <input
+                type="file"
+                id="profileAvatarInput"
+                accept="image/*"
+                hidden
+              />
+            </div>
+
+            <div class="profile-heading-text">
+              <span class="profile-badge" data-i18n="profile.badge">
+                Account Settings
+              </span>
+
+              <h2 id="profileModalTitle" data-i18n="profile.title">
+                Edit Profile
+              </h2>
+
+              <p data-i18n="profile.subtitle">
+                Update your personal information and keep your account secure.
+              </p>
+            </div>
+          </div>
+
+          <button
+            class="close-profile"
+            id="closeProfile"
+            type="button"
+            aria-label="Close profile modal"
+          >
+            <ion-icon name="close-outline"></ion-icon>
+          </button>
+        </div>
+
+        <form class="profile-form" id="profileForm">
+          <div class="profile-grid">
+            <div class="profile-field">
+              <label for="profileFullName" data-i18n="profile.name">
+                Change Name
+              </label>
+
+              <div class="profile-input-wrap">
+                <ion-icon name="person-outline"></ion-icon>
+                <input
+                  type="text"
+                  id="profileFullName"
+                  name="profileFullName"
+                  data-i18n-placeholder="profile.namePlaceholder"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="profile-field">
+              <label for="profileEmail" data-i18n="profile.email">
+                Change Email
+              </label>
+
+              <div class="profile-input-wrap">
+                <ion-icon name="mail-outline"></ion-icon>
+                <input
+                  type="email"
+                  id="profileEmail"
+                  name="profileEmail"
+                  data-i18n-placeholder="profile.emailPlaceholder"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="profile-field">
+              <label for="profilePassword" data-i18n="profile.password">
+                Change Password
+              </label>
+
+              <div class="profile-input-wrap">
+                <ion-icon name="lock-closed-outline"></ion-icon>
+                <input
+                  type="password"
+                  id="profilePassword"
+                  name="profilePassword"
+                  data-i18n-placeholder="profile.passwordPlaceholder"
+                  placeholder="Enter new password"
+                />
+              </div>
+            </div>
+
+            <div class="profile-field">
+              <label
+                for="profileConfirmPassword"
+                data-i18n="profile.confirmPassword"
+              >
+                Confirm Password
+              </label>
+
+              <div class="profile-input-wrap">
+                <ion-icon name="shield-checkmark-outline"></ion-icon>
+                <input
+                  type="password"
+                  id="profileConfirmPassword"
+                  name="profileConfirmPassword"
+                  data-i18n-placeholder="profile.confirmPasswordPlaceholder"
+                  placeholder="Repeat new password"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-note">
+            <ion-icon name="information-circle-outline"></ion-icon>
+            <span data-i18n="profile.note">
+              Leave password fields empty if you don’t want to change your
+              password.
+            </span>
+          </div>
+
+          <div class="profile-actions">
+            <button
+              type="button"
+              class="profile-cancel"
+              id="cancelProfile"
+              data-i18n="profile.cancel"
+            >
+              Cancel
+            </button>
+
+            <button type="submit" class="profile-save">
+              <ion-icon name="checkmark-circle-outline"></ion-icon>
+              <span data-i18n="profile.save">Save Changes</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- End Of Profile Modal -->
+
+    <!-- Avatar Crop Modal -->
+    <div
+      class="crop-modal"
+      id="cropModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cropModalTitle"
+    >
+      <div class="crop-box" tabindex="-1">
+        <div class="crop-header" data-i18n="crop.title">
+          <h3 id="cropModalTitle">Crop Avatar</h3>
+          <button
+            class="crop-close"
+            id="cropCancel"
+            type="button"
+            aria-label="Close crop modal"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="crop-image-wrap">
+          <img id="cropImage" alt="Avatar crop preview" />
+        </div>
+
+        <div class="crop-controls">
+          <label class="crop-zoom-label" for="zoomRange" data-i18n="crop.zoom">
+            Zoom
+          </label>
+          <input
+            type="range"
+            id="zoomRange"
+            min="0"
+            max="3"
+            step="0.01"
+            value="0"
+          />
+
+          <div class="crop-actions">
+            <button
+              class="crop-btn crop-btn-secondary"
+              id="cropCancelBtn"
+              type="button"
+              data-i18n="crop.cancel"
+            >
+              Cancel
+            </button>
+            <button
+              class="crop-btn crop-btn-primary"
+              id="cropSave"
+              type="button"
+              data-i18n="crop.save"
+            >
+              Save
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button id="scrollTopBtn" aria-label="Scroll to top">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="chatbot" id="chatbot">
+      <button
+        class="chatbot-fab"
+        id="chatbotToggle"
+        type="button"
+        aria-label="Open assistant"
+        aria-expanded="false"
+        aria-controls="chatbotWindow"
+      >
+        <span class="chatbot-fab-dot"></span>
+        <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+      </button>
+
+      <section
+        class="chatbot-panel is-hidden"
+        id="chatbotWindow"
+        aria-hidden="true"
+      >
+        <div class="chatbot-panel-top">
+          <div class="chatbot-title-wrap">
+            <span class="chatbot-status">
+              <span
+                data-i18n="chatbot.status"
+                class="chatbot-status-dot"
+              ></span>
+              Online
+            </span>
+            <h3 data-i18n="chatbot.title">Assistant</h3>
+            <p data-i18n="chatbot.subtitle">
+              Ask about services, pricing, projects
+            </p>
+          </div>
+
+          <button
+            class="chatbot-close"
+            id="chatbotClose"
+            type="button"
+            aria-label="Close assistant"
+          >
+            <ion-icon name="close-outline"></ion-icon>
+          </button>
+        </div>
+
+        <div class="chatbot-quick-actions">
+          <button
+            type="button"
+            class="chatbot-chip"
+            data-i18n="chatbot.pricing"
+          >
+            Pricing
+          </button>
+          <button
+            type="button"
+            class="chatbot-chip"
+            data-i18n="chatbot.projects"
+          >
+            Projects
+          </button>
+          <button
+            type="button"
+            class="chatbot-chip"
+            data-i18n="chatbot.contact"
+          >
+            Contact
+          </button>
+        </div>
+
+        <div class="chatbot-messages" id="chatbotMessages">
+          <div class="chatbot-message bot" data-i18n="chatbot.start">
+            Hi — I can help you choose a package, explore projects, or start a
+            conversation.
+          </div>
+        </div>
+
+        <form class="chatbot-form" id="chatbotForm">
+          <input
+            type="text"
+            id="chatbotInput"
+            data-i18n-placeholder="chatbot.placeholder"
+            placeholder="Type your message..."
+            autocomplete="off"
+          />
+          <button type="submit" id="chatbotSendBtn" class="chatbot-send">
+            <ion-icon name="arrow-forward-outline"></ion-icon>
+          </button>
+        </form>
+      </section>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://unpkg.com/cropperjs@1.6.2/dist/cropper.min.js"></script>
+
+    <script type="module" src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/tabs.js"></script>
+    <script src="js/password-toggle.js"></script>
+    <script src="js/form-validation.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/loading.js"></script>
+    <script src="js/assistant.js"></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+/* FOOTER */
+
+.footer {
+  padding: 80px 10%;
+  background: #020617;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+}
+
+.twitter {
+  margin: -2px 4px;
+}
+
+.linked {
+  margin: -2px 4px;
+}
+
+.insta {
+  margin: -2px 4px;
+}
+
+.github {
+  margin: -2px 4px;
+}
+
+.footer-col p {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: #9ca3af;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ion-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+.footer-col a:hover {
+  color: #7c7cff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 60px;
+  color: #6b7280;
+  font-size: 14px;
+}
